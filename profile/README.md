@@ -9,6 +9,7 @@
 
 <p>
   <a href="https://jellyglance.com"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/JellyGlance/Companion-App"><b>Companion App</b></a> &nbsp;·&nbsp;
   <a href="https://docs.jellyglance.com"><b>Documentation</b></a> &nbsp;·&nbsp;
   <a href="https://demo.jellyglance.com"><b>Live Demo</b></a> &nbsp;·&nbsp;
   <a href="https://discord.gg/dMGhv8j2kx"><b>Discord</b></a>
@@ -16,6 +17,7 @@
 
 <p>
   <a href="https://github.com/JellyGlance/Server/releases"><img src="https://img.shields.io/github/v/release/JellyGlance/Server?style=flat&label=release&color=7b5cff" alt="Latest release"></a>
+  <a href="https://github.com/JellyGlance/Companion-App/releases"><img src="https://img.shields.io/github/v/release/JellyGlance/Companion-App?style=flat&label=App-Version&color=7b5cff" alt="Latest release"></a>
   <a href="https://github.com/JellyGlance/Server/stargazers"><img src="https://img.shields.io/github/stars/JellyGlance/Server?style=flat&color=7b5cff" alt="GitHub stars"></a>
   <a href="https://github.com/JellyGlance/Server/pkgs/container/server"><img src="https://img.shields.io/badge/ghcr.io-jellyglance%2Fserver-7b5cff?style=flat&logo=docker&logoColor=white" alt="Container image"></a>
   <a href="https://discord.gg/dMGhv8j2kx"><img src="https://img.shields.io/badge/discord-community-7b5cff?style=flat&logo=discord&logoColor=white" alt="Discord"></a>
