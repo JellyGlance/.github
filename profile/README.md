@@ -104,6 +104,13 @@ JellyGlance is also available in **Unraid Community Apps**.
       </a><br>
       <sub>Contributor</sub>
     </td>
+        <td align="center" width="140">
+      <a href="https://github.com/roondar">
+        <img src="https://avatars.githubusercontent.com/u/634279?v=4&s=100" width="80" alt="roondar"><br>
+        <sub><b>roondar</b></sub>
+      </a><br>
+      <sub>Contributor</sub>
+    </td>
   </tr>
 </table>
 
